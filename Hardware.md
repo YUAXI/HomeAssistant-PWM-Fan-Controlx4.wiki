@@ -4,6 +4,8 @@
 
 ![PCB 实物](https://raw.githubusercontent.com/YUAXI/HomeAssistant-PWM-Fan-Controlx4/master/docs/images/hardware/pcb.jpg)
 
+![接口分布图](https://raw.githubusercontent.com/YUAXI/HomeAssistant-PWM-Fan-Controlx4/master/docs/images/hardware/interface-map-zh.webp)
+
 ## v1.0 与 v2.0 的差异
 
 两版共用同一套主控与风扇电路，v2.0 增加了 1-Wire 温度接口与更规范的扩展排针：
@@ -23,7 +25,7 @@
 
 > 选型建议：新装机直接上 **v2.0**，硬件预留了温度与雷达扩展；v1.0 板子的散热与风扇控制能力完全相同。
 >
-> 具体端子定义以实物丝印为准；本页与 README 中的 GPIO 映射来自固件配置，可用万用表/示波器复核。
+> 具体端子定义以实物丝印为准；本页与 README（英文主文档 `readme.md` / 中文 `README_ZH.md`）中的 GPIO 映射来自固件配置，可用万用表/示波器复核。
 
 ## GPIO 分配
 
